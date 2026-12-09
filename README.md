@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Quantum Machines Debuts Quanta AI for Processor Calibration](https://medium.com/majordigest/quantum-machines-debuts-quanta-ai-for-processor-calibration-cb63daa1278b?source=rss-22947912adc0------2)
+- [Tech Giants Propose Open Standards for AI Agent Interoperability](https://medium.com/majordigest/tech-giants-propose-open-standards-for-ai-agent-interoperability-1a2e4440e79f?source=rss-22947912adc0------2)
 - [OQC Secures UK ProQure Contract for Quantum Error Correction](https://medium.com/majordigest/oqc-secures-uk-proqure-contract-for-quantum-error-correction-5d9b5501c094?source=rss-22947912adc0------2)
 - [Modern AI agents transform object storage requirements](https://medium.com/majordigest/modern-ai-agents-transform-object-storage-requirements-8f43de97964e?source=rss-22947912adc0------2)
 - [Managing production AI agents with SRE controls](https://medium.com/majordigest/managing-production-ai-agents-with-sre-controls-c98d64744289?source=rss-22947912adc0------2)
-- [Anthropic Claude Ship Automates Pull Request Approvals](https://ai.plainenglish.io/anthropic-claude-ship-automates-pull-request-approvals-e36a851f48ba?source=rss-22947912adc0------2)
-- [Reduce CI costs by optimizing front-end DOM testing](https://levelup.gitconnected.com/reduce-ci-costs-by-optimizing-front-end-dom-testing-bb251382bfa2?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
