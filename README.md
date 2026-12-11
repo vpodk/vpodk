@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Maintain CI/CD Reliability During Rapid Code Growth](https://medium.com/majordigest/maintain-ci-cd-reliability-during-rapid-code-growth-55f73ce623e5?source=rss-22947912adc0------2)
+- [Unify agentic development to streamline AI software production](https://medium.com/majordigest/unify-agentic-development-to-streamline-ai-software-production-0585166f02b0?source=rss-22947912adc0------2)
+- [Microsoft Dynamics 365 shifts to task-based AI pricing](https://medium.com/majordigest/microsoft-dynamics-365-shifts-to-task-based-ai-pricing-26957c4cf3c5?source=rss-22947912adc0------2)
 - [Havuja Secures Seed Funds](https://medium.com/majordigest/havuja-secures-seed-funds-2449fc9cf263?source=rss-22947912adc0------2)
 - [Quantum Machines Debuts Quanta AI for Processor Calibration](https://medium.com/majordigest/quantum-machines-debuts-quanta-ai-for-processor-calibration-cb63daa1278b?source=rss-22947912adc0------2)
-- [Tech Giants Propose Open Standards for AI Agent Interoperability](https://medium.com/majordigest/tech-giants-propose-open-standards-for-ai-agent-interoperability-1a2e4440e79f?source=rss-22947912adc0------2)
-- [OQC Secures UK ProQure Contract for Quantum Error Correction](https://medium.com/majordigest/oqc-secures-uk-proqure-contract-for-quantum-error-correction-5d9b5501c094?source=rss-22947912adc0------2)
-- [Modern AI agents transform object storage requirements](https://medium.com/majordigest/modern-ai-agents-transform-object-storage-requirements-8f43de97964e?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
