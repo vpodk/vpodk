@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Cloudflare Everywhere extends serverless to private data centers](https://medium.com/majordigest/cloudflare-everywhere-extends-serverless-to-private-data-centers-de4c1eafa255?source=rss-22947912adc0------2)
 - [AI image recognition technology helps find missing pets](https://medium.com/majordigest/ai-image-recognition-technology-helps-find-missing-pets-cbd45c3e420f?source=rss-22947912adc0------2)
 - [What Is the Most Underrated Feature of SimpleLogin?](https://medium.com/@vpodk/what-is-the-most-underrated-feature-of-simplelogin-b74ecabaa115?source=rss-22947912adc0------2)
 - [IBM Projects 30 Billion Dollar Quantum Revenue](https://medium.com/majordigest/ibm-projects-30-billion-dollar-quantum-revenue-df3b385ada4f?source=rss-22947912adc0------2)
 - [Maintain CI/CD Reliability During Rapid Code Growth](https://medium.com/majordigest/maintain-ci-cd-reliability-during-rapid-code-growth-55f73ce623e5?source=rss-22947912adc0------2)
-- [Unify agentic development to streamline AI software production](https://medium.com/majordigest/unify-agentic-development-to-streamline-ai-software-production-0585166f02b0?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
