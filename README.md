@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Quantum research lowers RSA factoring resource needs](https://medium.com/majordigest/quantum-research-lowers-rsa-factoring-resource-needs-6b3a6b6b61b7?source=rss-22947912adc0------2)
+- [Python Performance Optimization Strategies](https://python.plainenglish.io/python-performance-optimization-strategies-c252d2bbb649?source=rss-22947912adc0------2)
 - [Xanadu Launches PennyLane 2.0 for Fault Tolerant Computing](https://medium.com/majordigest/xanadu-launches-pennylane-2-0-for-fault-tolerant-computing-8a2c49e82404?source=rss-22947912adc0------2)
 - [Cloudflare Everywhere extends serverless to private data centers](https://medium.com/majordigest/cloudflare-everywhere-extends-serverless-to-private-data-centers-de4c1eafa255?source=rss-22947912adc0------2)
 - [AI image recognition technology helps find missing pets](https://medium.com/majordigest/ai-image-recognition-technology-helps-find-missing-pets-cbd45c3e420f?source=rss-22947912adc0------2)
-- [What Is the Most Underrated Feature of SimpleLogin?](https://medium.com/@vpodk/what-is-the-most-underrated-feature-of-simplelogin-b74ecabaa115?source=rss-22947912adc0------2)
-- [IBM Projects 30 Billion Dollar Quantum Revenue](https://medium.com/majordigest/ibm-projects-30-billion-dollar-quantum-revenue-df3b385ada4f?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
