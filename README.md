@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Linux 7.4 release improves TCP and network hardware offload](https://medium.com/majordigest/linux-7-4-release-improves-tcp-and-network-hardware-offload-78a1bb7ae72c?source=rss-22947912adc0------2)
+- [Testing Post-Quantum Cryptography with AI Analysis](https://medium.com/majordigest/testing-post-quantum-cryptography-with-ai-analysis-7d9af2da01f7?source=rss-22947912adc0------2)
 - [AI Voice Cloning Threats to Financial Institution Security](https://medium.com/majordigest/ai-voice-cloning-threats-to-financial-institution-security-3653684b2dd3?source=rss-22947912adc0------2)
 - [Meta introduces Muse 2 AI video generation tools](https://medium.com/@vpodk/meta-introduces-muse-2-ai-video-generation-tools-7642a69b4966?source=rss-22947912adc0------2)
 - [Quantum research lowers RSA factoring resource needs](https://medium.com/majordigest/quantum-research-lowers-rsa-factoring-resource-needs-6b3a6b6b61b7?source=rss-22947912adc0------2)
-- [Python Performance Optimization Strategies](https://python.plainenglish.io/python-performance-optimization-strategies-c252d2bbb649?source=rss-22947912adc0------2)
-- [Xanadu Launches PennyLane 2.0 for Fault Tolerant Computing](https://medium.com/majordigest/xanadu-launches-pennylane-2-0-for-fault-tolerant-computing-8a2c49e82404?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
