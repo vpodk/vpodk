@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Infrastructure Requirements for Emerging Quantum Internet](https://medium.com/majordigest/infrastructure-requirements-for-emerging-quantum-internet-44bfa4689186?source=rss-22947912adc0------2)
 - [Scientists Link 100 Atoms to Single Optical Fiber](https://medium.com/majordigest/scientists-link-100-atoms-to-single-optical-fiber-837145cf9f62?source=rss-22947912adc0------2)
 - [Critical ITSM capabilities for the artificial intelligence era](https://medium.com/majordigest/critical-itsm-capabilities-for-the-artificial-intelligence-era-6c4afe9e231d?source=rss-22947912adc0------2)
 - [Decision models offer efficient enterprise AI alternatives](https://medium.com/majordigest/decision-models-offer-efficient-enterprise-ai-alternatives-4e3b85e6ccc8?source=rss-22947912adc0------2)
 - [Lean Programming Language Drives Major AI Math Proofs](https://medium.com/majordigest/lean-programming-language-drives-major-ai-math-proofs-aefa80129f62?source=rss-22947912adc0------2)
-- [Linux 7.4 release improves TCP and network hardware offload](https://medium.com/majordigest/linux-7-4-release-improves-tcp-and-network-hardware-offload-78a1bb7ae72c?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
