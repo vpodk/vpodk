@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Figma CEO Issues Warning Over AI Infrastructure Risks](https://medium.com/majordigest/figma-ceo-issues-warning-over-ai-infrastructure-risks-315f78a192ef?source=rss-22947912adc0------2)
+- [Top 10 Artificial Intelligence and Tech Books of 2026](https://medium.com/majordigest/top-10-artificial-intelligence-and-tech-books-of-2026-d43ccfec9635?source=rss-22947912adc0------2)
 - [Android Tap to Share Enables Photo Transfer by Touch](https://medium.com/majordigest/android-tap-to-share-enables-photo-transfer-by-touch-058a561dbce7?source=rss-22947912adc0------2)
 - [Critical Lessons From Recent Artificial Intelligence Failures](https://medium.com/majordigest/critical-lessons-from-recent-artificial-intelligence-failures-5d8fa5d9c869?source=rss-22947912adc0------2)
 - [Infrastructure Requirements for Emerging Quantum Internet](https://medium.com/majordigest/infrastructure-requirements-for-emerging-quantum-internet-44bfa4689186?source=rss-22947912adc0------2)
-- [Scientists Link 100 Atoms to Single Optical Fiber](https://medium.com/majordigest/scientists-link-100-atoms-to-single-optical-fiber-837145cf9f62?source=rss-22947912adc0------2)
-- [Critical ITSM capabilities for the artificial intelligence era](https://medium.com/majordigest/critical-itsm-capabilities-for-the-artificial-intelligence-era-6c4afe9e231d?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
