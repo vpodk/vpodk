@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Critical Flaws in Seven Top Programming Languages](https://medium.com/majordigest/critical-flaws-in-seven-top-programming-languages-cf4eaff36656?source=rss-22947912adc0------2)
 - [Enterprise AI adoption faces scrutiny over subscription costs](https://medium.com/majordigest/enterprise-ai-adoption-faces-scrutiny-over-subscription-costs-b322a797973f?source=rss-22947912adc0------2)
 - [New Siri AI Features for iPhone Performance](https://medium.com/majordigest/new-siri-ai-features-for-iphone-performance-1407b5746519?source=rss-22947912adc0------2)
 - [Figma CEO Issues Warning Over AI Infrastructure Risks](https://medium.com/majordigest/figma-ceo-issues-warning-over-ai-infrastructure-risks-315f78a192ef?source=rss-22947912adc0------2)
 - [Top 10 Artificial Intelligence and Tech Books of 2026](https://medium.com/majordigest/top-10-artificial-intelligence-and-tech-books-of-2026-d43ccfec9635?source=rss-22947912adc0------2)
-- [Android Tap to Share Enables Photo Transfer by Touch](https://medium.com/majordigest/android-tap-to-share-enables-photo-transfer-by-touch-058a561dbce7?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
