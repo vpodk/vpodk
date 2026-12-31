@@ -7,11 +7,11 @@ This experience allows me to code in most programming languages and technologies
 ### Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Merkle Tree Certificates Tackle Post-Quantum Network Latency](https://medium.com/majordigest/merkle-tree-certificates-tackle-post-quantum-network-latency-efa7a43a2800?source=rss-22947912adc0------2)
 - [New Algorithm Reduces Atom Loss Errors in Quantum Systems](https://medium.com/majordigest/new-algorithm-reduces-atom-loss-errors-in-quantum-systems-ad82f747f92c?source=rss-22947912adc0------2)
 - [Critical Flaws in Seven Top Programming Languages](https://medium.com/majordigest/critical-flaws-in-seven-top-programming-languages-cf4eaff36656?source=rss-22947912adc0------2)
 - [Enterprise AI adoption faces scrutiny over subscription costs](https://medium.com/majordigest/enterprise-ai-adoption-faces-scrutiny-over-subscription-costs-b322a797973f?source=rss-22947912adc0------2)
 - [New Siri AI Features for iPhone Performance](https://medium.com/majordigest/new-siri-ai-features-for-iphone-performance-1407b5746519?source=rss-22947912adc0------2)
-- [Figma CEO Issues Warning Over AI Infrastructure Risks](https://medium.com/majordigest/figma-ceo-issues-warning-over-ai-infrastructure-risks-315f78a192ef?source=rss-22947912adc0------2)
 <!-- BLOG-POST-LIST:END -->
 - [more posts...](https://medium.com/@vpodk)
 
